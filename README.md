@@ -7,7 +7,7 @@ version and restarts SOLIDWORKS.
 
 Built by Vukasin Nikolic - SolidCAM International Support Serbia.
 
-**Download the latest version** (now 1.7.3):
+**Download the latest version** (now 1.7.4):
 [SolidCAMPresetter.zip](https://github.com/vukasinnikolic/SolidCAMPresetter-releases/raw/main/SolidCAMPresetter.zip)
 or the exe on its own:
 [SolidCAMPresetter.exe](https://github.com/vukasinnikolic/SolidCAMPresetter-releases/raw/main/SolidCAMPresetter.exe).
@@ -19,6 +19,8 @@ The zip gets through mail, chat and browsers that block a bare `.exe`.
    "Install for you" adds a Start menu shortcut and the Explorer right-click
    entry, with no administrator rights. A newer version run the same way
    asks to update the installed copy.
+3. From 1.7.4 on the app updates itself: *Help → Check for updates*, or
+   **New version** at the right of the menu bar when one is out.
 
 **Administrator rights.** Switching between installs of the same SolidCAM
 version (e.g. 2026 and 2026 DV) needs none. Switching to another version
