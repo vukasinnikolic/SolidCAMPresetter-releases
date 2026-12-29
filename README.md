@@ -7,6 +7,8 @@ version and restarts SOLIDWORKS.
 
 Built by Vukasin Nikolic - SolidCAM International Support Serbia.
 
+![The SolidCAM Presetter window: presets on the left, what GO will change on the right, and the GO button](screenshot.png)
+
 **Download the latest version** (now 1.7.4):
 [SolidCAMPresetter.zip](https://github.com/vukasinnikolic/SolidCAMPresetter-releases/raw/main/SolidCAMPresetter.zip)
 or the exe on its own:
